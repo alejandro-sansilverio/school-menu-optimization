@@ -1,0 +1,13 @@
+#!/bin/bash
+# Alvo do irace (Linux/macOS/WSL/Git-Bash).
+# irace chama:  target-runner <config_id> <instance_id> <seed> <instance> <params...>
+# Deve imprimir na última linha da stdout UM número: o custo a minimizar.
+set -euo pipefail
+
+SEED="$3"
+INSTANCE="$4"
+shift 4                      # o que sobra são os switches dos parâmetros (--pc .. --etac .. --etam ..)
+
+HERE="$(cd "$(dirname "$0")" && pwd)"
+exec "${PYTHON:-python}" "$HERE/runner/target_runner.py" \
+    --instance "$INSTANCE" --seed "$SEED" "$@"

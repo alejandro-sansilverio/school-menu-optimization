@@ -1,0 +1,25 @@
+## Cenário irace — calibração do NSGA-II no nível DIÁRIO.
+## Rode a partir da pasta irace/:  irace --scenario scenario-dia.txt
+## (ou:  R -e 'irace::irace(scenario = irace::readScenario("scenario-dia.txt"))')
+
+## Alvo chamado por (config, instância, semente). Imprime o custo (1 - HV_ga/HV_exato).
+targetRunner       = "./target-runner"
+
+## Espaço de parâmetros (operadores SBX/PM).
+parameterFile      = "./parameters.txt"
+
+## Instâncias de treino: cardápios reais diários (datas passadas), uma por linha.
+trainInstancesDir  = ""
+trainInstancesFile = "./instancias/train-dia.txt"
+
+## Diretório de trabalho do irace (logs, arquivo .Rdata). Precisa existir.
+execDir            = "./execucao/dia"
+
+## Orçamento total de execuções do alvo (cada uma roda o GA a 100k avaliações,
+## ~8-12 s no diário). Ajuste conforme o tempo disponível.
+maxExperiments     = 800
+
+## Casas decimais dos parâmetros reais (p_c).
+
+## Semente do próprio irace (reprodutibilidade da corrida).
+seed               = 1

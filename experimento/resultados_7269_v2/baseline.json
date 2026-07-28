@@ -1,0 +1,1054 @@
+{
+  "vet_alvo": 708.4,
+  "micros_ref": {
+    "vitamina_a": 147,
+    "vitamina_c": 9,
+    "calcio": 350,
+    "ferro": 2
+  },
+  "dias": [
+    {
+      "data": "2026-08-17",
+      "dia_semana": "segunda",
+      "custo": 5.0777,
+      "desvio_nutricional": 5.251141,
+      "energia": 951.7,
+      "proteina": 43.12,
+      "carboidratos": 113.52,
+      "lipideos": 36.79,
+      "fibra_alimentar": 20.49,
+      "sodio": 661.42,
+      "calcio": 433.94,
+      "ferro": 5.86,
+      "vitamina_a": 139.36,
+      "vitamina_c": 19.01,
+      "viavel_macros": true,
+      "refeicoes": [
+        {
+          "tipo_refeicao_id": 42909,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18401,
+              "porcionamento": 4.0
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18468,
+              "porcionamento": 25.0
+            },
+            {
+              "alimento_id": 35084,
+              "ficha_preparo_id": null,
+              "porcionamento": 0.1
+            }
+          ],
+          "custo": 0.7524,
+          "energia": 98.3,
+          "proteina": 1.52,
+          "carboidratos": 11.75,
+          "lipideos": 4.94,
+          "fibra_alimentar": 0.5,
+          "sodio": 58.66,
+          "calcio": 0.14,
+          "ferro": 0.0,
+          "vitamina_a": 40.52,
+          "vitamina_c": 0.0
+        },
+        {
+          "tipo_refeicao_id": 42910,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18240,
+              "porcionamento": 69.03
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18362,
+              "porcionamento": 28.27
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18339,
+              "porcionamento": 84.56
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18270,
+              "porcionamento": 25.05
+            }
+          ],
+          "custo": 1.8407,
+          "energia": 453.04,
+          "proteina": 21.79,
+          "carboidratos": 61.56,
+          "lipideos": 13.7,
+          "fibra_alimentar": 15.97,
+          "sodio": 352.1,
+          "calcio": 80.98,
+          "ferro": 4.85,
+          "vitamina_a": 0.48,
+          "vitamina_c": 1.84
+        },
+        {
+          "tipo_refeicao_id": 42911,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18302,
+              "porcionamento": 41.49
+            }
+          ],
+          "custo": 0.5646,
+          "energia": 85.21,
+          "proteina": 3.25,
+          "carboidratos": 6.25,
+          "lipideos": 5.58,
+          "fibra_alimentar": 1.9,
+          "sodio": 36.57,
+          "calcio": 103.13,
+          "ferro": 0.12,
+          "vitamina_a": 40.86,
+          "vitamina_c": 2.61
+        },
+        {
+          "tipo_refeicao_id": 42912,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18312,
+              "porcionamento": 140.13
+            }
+          ],
+          "custo": 0.9799,
+          "energia": 195.08,
+          "proteina": 10.13,
+          "carboidratos": 24.92,
+          "lipideos": 6.06,
+          "fibra_alimentar": 2.11,
+          "sodio": 134.05,
+          "calcio": 23.59,
+          "ferro": 0.82,
+          "vitamina_a": 1.48,
+          "vitamina_c": 14.56
+        },
+        {
+          "tipo_refeicao_id": 42914,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18457,
+              "porcionamento": 200.0
+            }
+          ],
+          "custo": 0.94,
+          "energia": 120.06,
+          "proteina": 6.44,
+          "carboidratos": 9.04,
+          "lipideos": 6.5,
+          "fibra_alimentar": 0.0,
+          "sodio": 80.04,
+          "calcio": 226.1,
+          "ferro": 0.06,
+          "vitamina_a": 56.02,
+          "vitamina_c": 0.0
+        }
+      ]
+    },
+    {
+      "data": "2026-08-18",
+      "dia_semana": "terca",
+      "custo": 5.0186,
+      "desvio_nutricional": 5.336233,
+      "energia": 952.99,
+      "proteina": 43.87,
+      "carboidratos": 120.32,
+      "lipideos": 34.22,
+      "fibra_alimentar": 19.0,
+      "sodio": 665.16,
+      "calcio": 448.87,
+      "ferro": 5.92,
+      "vitamina_a": 187.09,
+      "vitamina_c": 17.22,
+      "viavel_macros": true,
+      "refeicoes": [
+        {
+          "tipo_refeicao_id": 42909,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18401,
+              "porcionamento": 4.0
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18468,
+              "porcionamento": 25.0
+            },
+            {
+              "alimento_id": 35085,
+              "ficha_preparo_id": null,
+              "porcionamento": 0.1
+            }
+          ],
+          "custo": 0.7524,
+          "energia": 98.3,
+          "proteina": 1.52,
+          "carboidratos": 11.75,
+          "lipideos": 4.94,
+          "fibra_alimentar": 0.5,
+          "sodio": 58.66,
+          "calcio": 0.14,
+          "ferro": 0.0,
+          "vitamina_a": 40.52,
+          "vitamina_c": 0.0
+        },
+        {
+          "tipo_refeicao_id": 42910,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18423,
+              "porcionamento": 126.49
+            }
+          ],
+          "custo": 0.9354,
+          "energia": 154.48,
+          "proteina": 9.65,
+          "carboidratos": 14.25,
+          "lipideos": 6.55,
+          "fibra_alimentar": 1.17,
+          "sodio": 146.51,
+          "calcio": 10.44,
+          "ferro": 0.64,
+          "vitamina_a": 1.67,
+          "vitamina_c": 10.47
+        },
+        {
+          "tipo_refeicao_id": 42911,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18425,
+              "porcionamento": 72.29
+            }
+          ],
+          "custo": 0.2386,
+          "energia": 66.17,
+          "proteina": 1.01,
+          "carboidratos": 17.24,
+          "lipideos": 0.09,
+          "fibra_alimentar": 1.41,
+          "sodio": 0.01,
+          "calcio": 2.47,
+          "ferro": 0.25,
+          "vitamina_a": 0.0,
+          "vitamina_c": 4.24
+        },
+        {
+          "tipo_refeicao_id": 42912,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18321,
+              "porcionamento": 22.63
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18339,
+              "porcionamento": 84.56
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18240,
+              "porcionamento": 68.98
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18367,
+              "porcionamento": 27.2
+            }
+          ],
+          "custo": 1.7362,
+          "energia": 435.38,
+          "proteina": 21.53,
+          "carboidratos": 61.41,
+          "lipideos": 11.87,
+          "fibra_alimentar": 15.92,
+          "sodio": 330.7,
+          "calcio": 79.7,
+          "ferro": 4.82,
+          "vitamina_a": 0.47,
+          "vitamina_c": 2.51
+        },
+        {
+          "tipo_refeicao_id": 42914,
+          "itens": [
+            {
+              "alimento_id": 35353,
+              "ficha_preparo_id": null,
+              "porcionamento": 40.0
+            }
+          ],
+          "custo": 1.356,
+          "energia": 198.66,
+          "proteina": 10.17,
+          "carboidratos": 15.67,
+          "lipideos": 10.76,
+          "fibra_alimentar": 0.0,
+          "sodio": 129.28,
+          "calcio": 356.11,
+          "ferro": 0.21,
+          "vitamina_a": 144.42,
+          "vitamina_c": 0.0
+        }
+      ]
+    },
+    {
+      "data": "2026-08-19",
+      "dia_semana": "quarta",
+      "custo": 5.3225,
+      "desvio_nutricional": 12.405161,
+      "energia": 927.09,
+      "proteina": 42.24,
+      "carboidratos": 127.9,
+      "lipideos": 28.59,
+      "fibra_alimentar": 20.75,
+      "sodio": 595.82,
+      "calcio": 337.83,
+      "ferro": 6.44,
+      "vitamina_a": 97.76,
+      "vitamina_c": 82.68,
+      "viavel_macros": true,
+      "refeicoes": [
+        {
+          "tipo_refeicao_id": 42909,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18401,
+              "porcionamento": 4.0
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18468,
+              "porcionamento": 25.0
+            },
+            {
+              "alimento_id": 35087,
+              "ficha_preparo_id": null,
+              "porcionamento": 0.1
+            }
+          ],
+          "custo": 0.7524,
+          "energia": 98.3,
+          "proteina": 1.52,
+          "carboidratos": 11.75,
+          "lipideos": 4.94,
+          "fibra_alimentar": 0.5,
+          "sodio": 58.66,
+          "calcio": 0.14,
+          "ferro": 0.0,
+          "vitamina_a": 40.52,
+          "vitamina_c": 0.0
+        },
+        {
+          "tipo_refeicao_id": 42910,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18339,
+              "porcionamento": 84.88
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18240,
+              "porcionamento": 69.03
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18262,
+              "porcionamento": 32.52
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18237,
+              "porcionamento": 22.4
+            }
+          ],
+          "custo": 1.7554,
+          "energia": 451.79,
+          "proteina": 22.2,
+          "carboidratos": 64.43,
+          "lipideos": 12.05,
+          "fibra_alimentar": 16.02,
+          "sodio": 304.26,
+          "calcio": 79.16,
+          "ferro": 4.97,
+          "vitamina_a": 0.5,
+          "vitamina_c": 7.83
+        },
+        {
+          "tipo_refeicao_id": 42911,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18428,
+              "porcionamento": 86.96
+            }
+          ],
+          "custo": 0.4261,
+          "energia": 39.43,
+          "proteina": 0.71,
+          "carboidratos": 10.04,
+          "lipideos": 0.1,
+          "fibra_alimentar": 1.57,
+          "sodio": 2.83,
+          "calcio": 21.63,
+          "ferro": 0.2,
+          "vitamina_a": 0.0,
+          "vitamina_c": 68.29
+        },
+        {
+          "tipo_refeicao_id": 42912,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18248,
+              "porcionamento": 84.27
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18257,
+              "porcionamento": 34.26
+            }
+          ],
+          "custo": 1.4486,
+          "energia": 217.51,
+          "proteina": 11.37,
+          "carboidratos": 32.63,
+          "lipideos": 4.99,
+          "fibra_alimentar": 2.66,
+          "sodio": 150.03,
+          "calcio": 10.8,
+          "ferro": 1.21,
+          "vitamina_a": 0.72,
+          "vitamina_c": 6.56
+        },
+        {
+          "tipo_refeicao_id": 42914,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18457,
+              "porcionamento": 200.0
+            }
+          ],
+          "custo": 0.94,
+          "energia": 120.06,
+          "proteina": 6.44,
+          "carboidratos": 9.04,
+          "lipideos": 6.5,
+          "fibra_alimentar": 0.0,
+          "sodio": 80.04,
+          "calcio": 226.1,
+          "ferro": 0.06,
+          "vitamina_a": 56.02,
+          "vitamina_c": 0.0
+        }
+      ]
+    },
+    {
+      "data": "2026-08-20",
+      "dia_semana": "quinta",
+      "custo": 4.7886,
+      "desvio_nutricional": 2.910523,
+      "energia": 749.37,
+      "proteina": 34.55,
+      "carboidratos": 98.49,
+      "lipideos": 24.59,
+      "fibra_alimentar": 10.95,
+      "sodio": 458.53,
+      "calcio": 419.92,
+      "ferro": 2.87,
+      "vitamina_a": 185.96,
+      "vitamina_c": 20.49,
+      "viavel_macros": true,
+      "refeicoes": [
+        {
+          "tipo_refeicao_id": 42909,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18401,
+              "porcionamento": 4.0
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18468,
+              "porcionamento": 25.0
+            },
+            {
+              "alimento_id": 35086,
+              "ficha_preparo_id": null,
+              "porcionamento": 0.1
+            }
+          ],
+          "custo": 0.7524,
+          "energia": 98.3,
+          "proteina": 1.52,
+          "carboidratos": 11.75,
+          "lipideos": 4.94,
+          "fibra_alimentar": 0.5,
+          "sodio": 58.66,
+          "calcio": 0.14,
+          "ferro": 0.0,
+          "vitamina_a": 40.52,
+          "vitamina_c": 0.0
+        },
+        {
+          "tipo_refeicao_id": 42910,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18344,
+              "porcionamento": 115.76
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18256,
+              "porcionamento": 23.53
+            }
+          ],
+          "custo": 1.3609,
+          "energia": 175.97,
+          "proteina": 12.64,
+          "carboidratos": 17.83,
+          "lipideos": 5.65,
+          "fibra_alimentar": 1.38,
+          "sodio": 175.16,
+          "calcio": 14.98,
+          "ferro": 0.32,
+          "vitamina_a": 1.01,
+          "vitamina_c": 5.12
+        },
+        {
+          "tipo_refeicao_id": 42911,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18427,
+              "porcionamento": 47.62
+            }
+          ],
+          "custo": 0.3333,
+          "energia": 26.44,
+          "proteina": 0.14,
+          "carboidratos": 7.21,
+          "lipideos": 0.0,
+          "fibra_alimentar": 0.64,
+          "sodio": 0.0,
+          "calcio": 0.91,
+          "ferro": 0.04,
+          "vitamina_a": 0.0,
+          "vitamina_c": 1.15
+        },
+        {
+          "tipo_refeicao_id": 42912,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18317,
+              "porcionamento": 151.13
+            }
+          ],
+          "custo": 0.986,
+          "energia": 250.0,
+          "proteina": 10.08,
+          "carboidratos": 46.03,
+          "lipideos": 3.24,
+          "fibra_alimentar": 8.42,
+          "sodio": 95.43,
+          "calcio": 47.77,
+          "ferro": 2.3,
+          "vitamina_a": 0.0,
+          "vitamina_c": 14.22
+        },
+        {
+          "tipo_refeicao_id": 42914,
+          "itens": [
+            {
+              "alimento_id": 35353,
+              "ficha_preparo_id": null,
+              "porcionamento": 40.0
+            }
+          ],
+          "custo": 1.356,
+          "energia": 198.66,
+          "proteina": 10.17,
+          "carboidratos": 15.67,
+          "lipideos": 10.76,
+          "fibra_alimentar": 0.0,
+          "sodio": 129.28,
+          "calcio": 356.11,
+          "ferro": 0.21,
+          "vitamina_a": 144.42,
+          "vitamina_c": 0.0
+        }
+      ]
+    },
+    {
+      "data": "2026-08-21",
+      "dia_semana": "sexta",
+      "custo": 4.3891,
+      "desvio_nutricional": 9.804712,
+      "energia": 732.12,
+      "proteina": 25.38,
+      "carboidratos": 107.6,
+      "lipideos": 23.78,
+      "fibra_alimentar": 14.7,
+      "sodio": 541.33,
+      "calcio": 304.43,
+      "ferro": 3.09,
+      "vitamina_a": 97.37,
+      "vitamina_c": 86.35,
+      "viavel_macros": true,
+      "refeicoes": [
+        {
+          "tipo_refeicao_id": 42909,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18401,
+              "porcionamento": 4.0
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18468,
+              "porcionamento": 25.0
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18294,
+              "porcionamento": 0.1
+            }
+          ],
+          "custo": 0.756,
+          "energia": 98.3,
+          "proteina": 1.52,
+          "carboidratos": 11.75,
+          "lipideos": 4.94,
+          "fibra_alimentar": 0.5,
+          "sodio": 58.65,
+          "calcio": 0.15,
+          "ferro": 0.0,
+          "vitamina_a": 40.52,
+          "vitamina_c": 0.0
+        },
+        {
+          "tipo_refeicao_id": 42910,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18421,
+              "porcionamento": 153.85
+            }
+          ],
+          "custo": 1.0896,
+          "energia": 209.63,
+          "proteina": 9.97,
+          "carboidratos": 35.56,
+          "lipideos": 3.71,
+          "fibra_alimentar": 9.33,
+          "sodio": 114.31,
+          "calcio": 51.69,
+          "ferro": 2.43,
+          "vitamina_a": 0.0,
+          "vitamina_c": 6.79
+        },
+        {
+          "tipo_refeicao_id": 42911,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18429,
+              "porcionamento": 108.33
+            }
+          ],
+          "custo": 0.4875,
+          "energia": 78.52,
+          "proteina": 0.44,
+          "carboidratos": 20.96,
+          "lipideos": 0.18,
+          "fibra_alimentar": 1.77,
+          "sodio": 2.01,
+          "calcio": 12.61,
+          "ferro": 0.1,
+          "vitamina_a": 0.0,
+          "vitamina_c": 70.98
+        },
+        {
+          "tipo_refeicao_id": 42912,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18964,
+              "porcionamento": 47.22
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18339,
+              "porcionamento": 84.56
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18361,
+              "porcionamento": 22.88
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18237,
+              "porcionamento": 22.4
+            }
+          ],
+          "custo": 1.1161,
+          "energia": 225.6,
+          "proteina": 7.01,
+          "carboidratos": 30.29,
+          "lipideos": 8.44,
+          "fibra_alimentar": 3.11,
+          "sodio": 286.31,
+          "calcio": 13.88,
+          "ferro": 0.5,
+          "vitamina_a": 0.82,
+          "vitamina_c": 8.58
+        },
+        {
+          "tipo_refeicao_id": 42914,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18457,
+              "porcionamento": 200.0
+            }
+          ],
+          "custo": 0.94,
+          "energia": 120.06,
+          "proteina": 6.44,
+          "carboidratos": 9.04,
+          "lipideos": 6.5,
+          "fibra_alimentar": 0.0,
+          "sodio": 80.04,
+          "calcio": 226.1,
+          "ferro": 0.06,
+          "vitamina_a": 56.02,
+          "vitamina_c": 0.0
+        }
+      ]
+    },
+    {
+      "data": "2026-08-24",
+      "dia_semana": "segunda",
+      "custo": 4.3794,
+      "desvio_nutricional": 4.201245,
+      "energia": 918.39,
+      "proteina": 40.54,
+      "carboidratos": 116.5,
+      "lipideos": 33.15,
+      "fibra_alimentar": 20.19,
+      "sodio": 617.99,
+      "calcio": 415.09,
+      "ferro": 5.41,
+      "vitamina_a": 138.97,
+      "vitamina_c": 14.63,
+      "viavel_macros": true,
+      "refeicoes": [
+        {
+          "tipo_refeicao_id": 42909,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18401,
+              "porcionamento": 4.0
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18468,
+              "porcionamento": 25.0
+            },
+            {
+              "alimento_id": 35087,
+              "ficha_preparo_id": null,
+              "porcionamento": 0.1
+            }
+          ],
+          "custo": 0.7524,
+          "energia": 98.3,
+          "proteina": 1.52,
+          "carboidratos": 11.75,
+          "lipideos": 4.94,
+          "fibra_alimentar": 0.5,
+          "sodio": 58.66,
+          "calcio": 0.14,
+          "ferro": 0.0,
+          "vitamina_a": 40.52,
+          "vitamina_c": 0.0
+        },
+        {
+          "tipo_refeicao_id": 42910,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18266,
+              "porcionamento": 63.93
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18388,
+              "porcionamento": 9.95
+            }
+          ],
+          "custo": 0.7755,
+          "energia": 159.33,
+          "proteina": 8.12,
+          "carboidratos": 25.22,
+          "lipideos": 3.13,
+          "fibra_alimentar": 1.8,
+          "sodio": 143.49,
+          "calcio": 6.06,
+          "ferro": 0.52,
+          "vitamina_a": 0.52,
+          "vitamina_c": 4.27
+        },
+        {
+          "tipo_refeicao_id": 42911,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18302,
+              "porcionamento": 41.49
+            }
+          ],
+          "custo": 0.5646,
+          "energia": 85.21,
+          "proteina": 3.25,
+          "carboidratos": 6.25,
+          "lipideos": 5.58,
+          "fibra_alimentar": 1.9,
+          "sodio": 36.57,
+          "calcio": 103.13,
+          "ferro": 0.12,
+          "vitamina_a": 40.86,
+          "vitamina_c": 2.61
+        },
+        {
+          "tipo_refeicao_id": 42912,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18339,
+              "porcionamento": 84.56
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18240,
+              "porcionamento": 68.97
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18283,
+              "porcionamento": 32.38
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18237,
+              "porcionamento": 22.4
+            }
+          ],
+          "custo": 1.3469,
+          "energia": 455.48,
+          "proteina": 21.22,
+          "carboidratos": 64.24,
+          "lipideos": 13.0,
+          "fibra_alimentar": 15.99,
+          "sodio": 299.23,
+          "calcio": 79.66,
+          "ferro": 4.71,
+          "vitamina_a": 1.04,
+          "vitamina_c": 7.75
+        },
+        {
+          "tipo_refeicao_id": 42914,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18457,
+              "porcionamento": 200.0
+            }
+          ],
+          "custo": 0.94,
+          "energia": 120.06,
+          "proteina": 6.44,
+          "carboidratos": 9.04,
+          "lipideos": 6.5,
+          "fibra_alimentar": 0.0,
+          "sodio": 80.04,
+          "calcio": 226.1,
+          "ferro": 0.06,
+          "vitamina_a": 56.02,
+          "vitamina_c": 0.0
+        }
+      ]
+    },
+    {
+      "data": "2026-08-25",
+      "dia_semana": "terca",
+      "custo": 5.3146,
+      "desvio_nutricional": 10.111459,
+      "energia": 788.09,
+      "proteina": 28.04,
+      "carboidratos": 116.9,
+      "lipideos": 25.28,
+      "fibra_alimentar": 14.56,
+      "sodio": 603.51,
+      "calcio": 304.33,
+      "ferro": 3.76,
+      "vitamina_a": 97.04,
+      "vitamina_c": 82.89,
+      "viavel_macros": true,
+      "refeicoes": [
+        {
+          "tipo_refeicao_id": 42909,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18401,
+              "porcionamento": 4.0
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18468,
+              "porcionamento": 25.0
+            },
+            {
+              "alimento_id": 35084,
+              "ficha_preparo_id": null,
+              "porcionamento": 0.1
+            }
+          ],
+          "custo": 0.7524,
+          "energia": 98.3,
+          "proteina": 1.52,
+          "carboidratos": 11.75,
+          "lipideos": 4.94,
+          "fibra_alimentar": 0.5,
+          "sodio": 58.66,
+          "calcio": 0.14,
+          "ferro": 0.0,
+          "vitamina_a": 40.52,
+          "vitamina_c": 0.0
+        },
+        {
+          "tipo_refeicao_id": 42910,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18419,
+              "porcionamento": 158.32
+            }
+          ],
+          "custo": 1.1005,
+          "energia": 219.14,
+          "proteina": 10.06,
+          "carboidratos": 37.97,
+          "lipideos": 3.61,
+          "fibra_alimentar": 8.69,
+          "sodio": 111.52,
+          "calcio": 45.79,
+          "ferro": 2.47,
+          "vitamina_a": 0.0,
+          "vitamina_c": 16.09
+        },
+        {
+          "tipo_refeicao_id": 42911,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18432,
+              "porcionamento": 192.37
+            }
+          ],
+          "custo": 0.8972,
+          "energia": 129.5,
+          "proteina": 1.84,
+          "carboidratos": 33.84,
+          "lipideos": 0.19,
+          "fibra_alimentar": 3.41,
+          "sodio": 2.25,
+          "calcio": 20.7,
+          "ferro": 0.48,
+          "vitamina_a": 0.0,
+          "vitamina_c": 59.78
+        },
+        {
+          "tipo_refeicao_id": 42912,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18339,
+              "porcionamento": 84.56
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18287,
+              "porcionamento": 33.27
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18253,
+              "porcionamento": 19.05
+            },
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18270,
+              "porcionamento": 25.05
+            }
+          ],
+          "custo": 1.6245,
+          "energia": 221.09,
+          "proteina": 8.19,
+          "carboidratos": 24.29,
+          "lipideos": 10.05,
+          "fibra_alimentar": 1.96,
+          "sodio": 351.04,
+          "calcio": 11.6,
+          "ferro": 0.75,
+          "vitamina_a": 0.49,
+          "vitamina_c": 7.02
+        },
+        {
+          "tipo_refeicao_id": 42914,
+          "itens": [
+            {
+              "alimento_id": null,
+              "ficha_preparo_id": 18457,
+              "porcionamento": 200.0
+            }
+          ],
+          "custo": 0.94,
+          "energia": 120.06,
+          "proteina": 6.44,
+          "carboidratos": 9.04,
+          "lipideos": 6.5,
+          "fibra_alimentar": 0.0,
+          "sodio": 80.04,
+          "calcio": 226.1,
+          "ferro": 0.06,
+          "vitamina_a": 56.02,
+          "vitamina_c": 0.0
+        }
+      ]
+    }
+  ]
+}

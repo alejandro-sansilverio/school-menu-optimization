@@ -1,0 +1,15 @@
+# Versions pinned to the computational environment reported in the paper
+# (Table "Computational environment"). Python 3.14.0.
+
+# --- Optimization core -------------------------------------------------------
+pulp==3.3.0            # MILP / epsilon-constraint method (bundled CBC 2.10.3 solver)
+pymoo==0.6.1.6         # NSGA-II
+numpy==2.4.3
+
+# --- Database access ---------------------------------------------------------
+# Required only to re-run the experiments against the original (confidential)
+# database. These modules are imported at load time by the experiment scripts,
+# so keep them installed even for the offline reproduction path.
+SQLAlchemy==2.0.44
+psycopg2-binary==2.9.11
+pydantic-settings==2.12.0

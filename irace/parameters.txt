@@ -1,0 +1,14 @@
+# Espaço de parâmetros calibrado pelo irace — hiperparâmetros do NSGA-II (pymoo).
+#
+# Calibração de ORÇAMENTO FIXO: o total de avaliações B = população × gerações é
+# fixo por nível (diário 100.000; semanal 900.000, ver runner/nucleo.py). O irace
+# calibra a POPULAÇÃO (a divisão do orçamento; gerações = B / população) e os
+# operadores CRUZAMENTO (prob. SBX) e MUTAÇÃO (prob. PM, em fração). Os índices de
+# distribuição eta_c/eta_m ficam fixos nos valores do projeto (10). Parte-se de
+# valores de referência de trabalhos da mesma linha (pop 100-600, cruzamento
+# 0.50-0.986, mutação 0.05-0.10).
+#
+# nome            switch     tipo  domínio
+population        "--pop "   i     (100, 600)      # tamanho da população (gerações = B/pop)
+prob_crossover    "--pc "    r     (0.50, 1.00)    # probabilidade de cruzamento SBX (p_c)
+prob_mutation     "--pm "    r     (0.01, 0.15)    # probabilidade de mutação PM (fração; ref. 0.05-0.10)

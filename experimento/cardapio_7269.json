@@ -1,0 +1,230 @@
+[
+  {
+    "id": 111238,
+    "data": "2026-07-27T03:00:00.000Z",
+    "diaSemana": { "id": 2, "nome": "Segunda" },
+    "tipoRefeicoes": [
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [35353], "fichaPreparoIds": [] },
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [], "fichaPreparoIds": [18401, 18468, 18294] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18390, 18339, 18283, 18321] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18426] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18318] }
+    ]
+  },
+  {
+    "id": 111239,
+    "data": "2026-07-28T03:00:00.000Z",
+    "diaSemana": { "id": 3, "nome": "Terça" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35084], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18425] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18240, 18339, 18362, 18270] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [], "fichaPreparoIds": [18457] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18424] }
+    ]
+  },
+  {
+    "id": 111240,
+    "data": "2026-07-29T03:00:00.000Z",
+    "diaSemana": { "id": 4, "nome": "Quarta" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35085], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [35353], "fichaPreparoIds": [] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18240, 18339, 18262, 19559] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18427] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18312] }
+    ]
+  },
+  {
+    "id": 111241,
+    "data": "2026-08-03T03:00:00.000Z",
+    "diaSemana": { "id": 2, "nome": "Segunda" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35087], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18339, 18240, 18237, 18361] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18248] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18427] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [], "fichaPreparoIds": [18457] }
+    ]
+  },
+  {
+    "id": 111242,
+    "data": "2026-08-04T03:00:00.000Z",
+    "diaSemana": { "id": 3, "nome": "Terça" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35086], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [35353], "fichaPreparoIds": [] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18339, 18270, 18362, 19559] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18425] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18420] }
+    ]
+  },
+  {
+    "id": 111243,
+    "data": "2026-08-05T03:00:00.000Z",
+    "diaSemana": { "id": 4, "nome": "Quarta" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35084], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18428] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18964, 18339, 18361, 18402] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [], "fichaPreparoIds": [18457] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18318] }
+    ]
+  },
+  {
+    "id": 111244,
+    "data": "2026-08-06T03:00:00.000Z",
+    "diaSemana": { "id": 5, "nome": "Quinta" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35085], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [35353], "fichaPreparoIds": [] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18344, 18388] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18302] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [20760] }
+    ]
+  },
+  {
+    "id": 111245,
+    "data": "2026-08-10T03:00:00.000Z",
+    "diaSemana": { "id": 2, "nome": "Segunda" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35086], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [35353], "fichaPreparoIds": [] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18390, 18262, 18339] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18427] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18318] }
+    ]
+  },
+  {
+    "id": 111246,
+    "data": "2026-08-11T03:00:00.000Z",
+    "diaSemana": { "id": 3, "nome": "Terça" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35087], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18302] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18339, 18240, 18283, 18237] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18266, 18388] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [], "fichaPreparoIds": [18457] }
+    ]
+  },
+  {
+    "id": 111247,
+    "data": "2026-08-12T03:00:00.000Z",
+    "diaSemana": { "id": 4, "nome": "Quarta" },
+    "tipoRefeicoes": [
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [35353], "fichaPreparoIds": [] },
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [], "fichaPreparoIds": [18401, 18468, 18294] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18240, 18383, 18339, 18362] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18425] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18424] }
+    ]
+  },
+  {
+    "id": 111248,
+    "data": "2026-08-13T03:00:00.000Z",
+    "diaSemana": { "id": 5, "nome": "Quinta" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35084], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18432] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18339, 18287, 18253, 18387] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [], "fichaPreparoIds": [18457] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18419] }
+    ]
+  },
+  {
+    "id": 111249,
+    "data": "2026-08-14T03:00:00.000Z",
+    "diaSemana": { "id": 6, "nome": "Sexta" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35085], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [35353], "fichaPreparoIds": [] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18344, 18321] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18428] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18421] }
+    ]
+  },
+  {
+    "id": 111250,
+    "data": "2026-08-17T03:00:00.000Z",
+    "diaSemana": { "id": 2, "nome": "Segunda" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35084], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [], "fichaPreparoIds": [18457] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18240, 18362, 18339, 18270] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18302] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18312] }
+    ]
+  },
+  {
+    "id": 111251,
+    "data": "2026-08-18T03:00:00.000Z",
+    "diaSemana": { "id": 3, "nome": "Terça" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35085], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [35353], "fichaPreparoIds": [] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18425] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18321, 18339, 18240, 18367] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18423] }
+    ]
+  },
+  {
+    "id": 111252,
+    "data": "2026-08-19T03:00:00.000Z",
+    "diaSemana": { "id": 4, "nome": "Quarta" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35087], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18339, 18240, 18262, 18237] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18428] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18248, 18257] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [], "fichaPreparoIds": [18457] }
+    ]
+  },
+  {
+    "id": 111253,
+    "data": "2026-08-20T03:00:00.000Z",
+    "diaSemana": { "id": 5, "nome": "Quinta" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35086], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [35353], "fichaPreparoIds": [] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18344, 18256] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18427] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18317] }
+    ]
+  },
+  {
+    "id": 111254,
+    "data": "2026-08-21T03:00:00.000Z",
+    "diaSemana": { "id": 6, "nome": "Sexta" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [], "fichaPreparoIds": [18401, 18468, 18294] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18421] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18429] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18964, 18339, 18361, 18237] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [], "fichaPreparoIds": [18457] }
+    ]
+  },
+  {
+    "id": 111255,
+    "data": "2026-08-24T03:00:00.000Z",
+    "diaSemana": { "id": 2, "nome": "Segunda" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35087], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18266, 18388] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18302] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18339, 18240, 18283, 18237] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [], "fichaPreparoIds": [18457] }
+    ]
+  },
+  {
+    "id": 111256,
+    "data": "2026-08-25T03:00:00.000Z",
+    "diaSemana": { "id": 3, "nome": "Terça" },
+    "tipoRefeicoes": [
+      { "id": 42909, "nome": "Lanche da manhã", "alimentoIds": [35084], "fichaPreparoIds": [18401, 18468] },
+      { "id": 42911, "nome": "Lanche da Tarde", "alimentoIds": [], "fichaPreparoIds": [18432] },
+      { "id": 42912, "nome": "Jantar", "alimentoIds": [], "fichaPreparoIds": [18339, 18287, 18253, 18270] },
+      { "id": 42914, "nome": "Café da manhã", "alimentoIds": [], "fichaPreparoIds": [18457] },
+      { "id": 42910, "nome": "Almoço", "alimentoIds": [], "fichaPreparoIds": [18419] }
+    ]
+  }
+]

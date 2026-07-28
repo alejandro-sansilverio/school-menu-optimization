@@ -1,0 +1,70 @@
+{
+  "baseline_resumo": {
+    "desvio_medio": 7.145782000000001,
+    "custo_medio": 4.898642857142858,
+    "dias_viaveis": 7,
+    "n_dias": 7
+  },
+  "resumo": {
+    "dia": {
+      "LP": {
+        "hv_medio": 0.9611192857142858,
+        "desvio_medio": 2.5274288571428576,
+        "custo_medio": 7.406271428571428,
+        "tempo_medio_s": 26.495714285714286,
+        "n_com_solucao": 7,
+        "n_execucoes": 7
+      },
+      "GA": {
+        "hv_medio": 0.9278005714285714,
+        "desvio_medio": 2.541640857142857,
+        "custo_medio": 6.769357142857143,
+        "tempo_medio_s": 15.272857142857145,
+        "n_com_solucao": 7,
+        "n_execucoes": 7
+      },
+      "razao_hv_ga_lp": 0.9653334244968849
+    },
+    "semana": {
+      "LP": {
+        "hv_medio": 1.0022205,
+        "desvio_medio": 2.124063,
+        "custo_medio": 6.965949999999999,
+        "tempo_medio_s": 38.58,
+        "n_com_solucao": 2,
+        "n_execucoes": 2
+      },
+      "GA": {
+        "hv_medio": 0.9262235,
+        "desvio_medio": 2.1801885,
+        "custo_medio": 5.50365,
+        "tempo_medio_s": 136.89,
+        "n_com_solucao": 2,
+        "n_execucoes": 2
+      },
+      "razao_hv_ga_lp": 0.9241713774563581
+    }
+  },
+  "config": {
+    "n_epsilons_dia": 560,
+    "n_epsilons_semana": 520,
+    "ga_dia": {
+      "population_size": 560,
+      "generations": 180,
+      "random_seed": 42,
+      "prob_crossover": 0.7756,
+      "eta_crossover": 10.0,
+      "prob_mutation": 0.0261,
+      "eta_mutation": 10.0
+    },
+    "ga_semana": {
+      "population_size": 520,
+      "generations": 1730,
+      "random_seed": 42,
+      "prob_crossover": 0.586,
+      "eta_crossover": 10.0,
+      "prob_mutation": 0.14,
+      "eta_mutation": 10.0
+    }
+  }
+}

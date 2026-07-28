@@ -1,0 +1,20 @@
+## Cenário irace — calibração do NSGA-II no nível SEMANAL.
+## Rode a partir da pasta irace/:  irace --scenario scenario-semana.txt
+##
+## O semanal é mais caro por execução (mais variáveis, orçamento de busca maior):
+## reduza maxExperiments se o tempo for curto, ou baixe o orçamento de calibração
+## via IRACE_POP_SEMANA / IRACE_GEN_SEMANA (ver runner/nucleo.py e README).
+
+targetRunner       = "./target-runner"
+parameterFile      = "./parameters.txt"
+
+trainInstancesDir  = ""
+trainInstancesFile = "./instancias/train-semana.txt"
+
+execDir            = "./execucao/semana"
+
+## Cada execução do alvo roda o GA no orçamento de PRODUÇÃO (900k avaliações,
+## ~60-90 s). maxExperiments modesto para manter a calibração tratável; aumente
+## se tiver tempo, ou reduza o orçamento via IRACE_BUDGET_SEMANA para acelerar.
+maxExperiments     = 200
+seed               = 1

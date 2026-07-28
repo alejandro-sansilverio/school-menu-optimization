@@ -1,0 +1,87 @@
+{
+  "descricao": "HV normalizado pela UNIÃO (MILP+30GA) vs. só MILP; GD/IGD idênticos (referência = MILP em ambos)",
+  "niveis": {
+    "dia": {
+      "n_seeds": 30,
+      "uniao": {
+        "ideal": [
+          5.0838,
+          1.771367
+        ],
+        "nadir": [
+          5.2913,
+          4.082176
+        ],
+        "hv_exato": 0.9718979891160743,
+        "resumo_hv_ratio": {
+          "media": 0.9509825316391292,
+          "mediana": 0.9645667356770701,
+          "desvio_padrao": 0.05617448319643523,
+          "minimo": 0.68537487768451,
+          "maximo": 0.987979086350397
+        },
+        "seed_representativa": 7
+      },
+      "milp": {
+        "ideal": [
+          5.0838,
+          1.771367
+        ],
+        "nadir": [
+          5.2283,
+          4.082176
+        ],
+        "hv_exato": 0.9149573200109722,
+        "resumo_hv_ratio": {
+          "media": 0.9265523087114999,
+          "mediana": 0.9478055283276569,
+          "desvio_padrao": 0.0858562289809903,
+          "minimo": 0.5204591917595345,
+          "maximo": 0.9827921533568597
+        },
+        "seed_representativa": 7
+      }
+    },
+    "semana": {
+      "n_seeds": 30,
+      "uniao": {
+        "ideal": [
+          5.305,
+          2.107451
+        ],
+        "nadir": [
+          8.3475,
+          3.044144
+        ],
+        "hv_exato": 1.0732085843564254,
+        "resumo_hv_ratio": {
+          "media": 0.9058547607046336,
+          "mediana": 0.906533128975707,
+          "desvio_padrao": 0.01963538232172563,
+          "minimo": 0.8721978753563684,
+          "maximo": 0.9409316853833899
+        },
+        "seed_representativa": 1
+      },
+      "milp": {
+        "ideal": [
+          5.305,
+          2.107451
+        ],
+        "nadir": [
+          8.3475,
+          3.044144
+        ],
+        "hv_exato": 1.0732085843564254,
+        "resumo_hv_ratio": {
+          "media": 0.9058547607046336,
+          "mediana": 0.906533128975707,
+          "desvio_padrao": 0.01963538232172563,
+          "minimo": 0.8721978753563684,
+          "maximo": 0.9409316853833899
+        },
+        "seed_representativa": 1
+      }
+    }
+  }
+}

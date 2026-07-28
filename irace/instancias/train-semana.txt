@@ -1,0 +1,12 @@
+instancias/semana/sem_f20_org4901_c299.json
+instancias/semana/sem_f20_org5846_c2499.json
+instancias/semana/sem_f3_org4901_c344.json
+instancias/semana/sem_f3_org4901_c349.json
+instancias/semana/sem_f4_org142_c1818.json
+instancias/semana/sem_f4_org2867_c4772.json
+instancias/semana/sem_f4_org5826_c2399.json
+instancias/semana/sem_f6_org2867_c3414.json
+instancias/semana/sem_f6_org2867_c4771.json
+instancias/semana/sem_f7_org4174_c3365.json
+instancias/semana/sem_f7_org4174_c4544.json
+instancias/semana/sem_f7_org5861_c4499.json
